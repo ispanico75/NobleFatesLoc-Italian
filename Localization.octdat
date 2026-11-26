@@ -1,0 +1,22 @@
+{
+    id Oct.Localization.Manager
+    type LocalizationManager
+    appendonly
+
+    localizedLanguages =
+    [
+        Italiano
+    ]
+}
+
+{
+    id Oct.Localization.Languages.Italian
+    type LocalizationLanguage
+
+    name = Italiano
+
+    files =
+    [
+        \game.loc
+    ]
+}
